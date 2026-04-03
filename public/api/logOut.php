@@ -1,0 +1,5 @@
+<?php
+session_start();
+session_destroy();
+header("Location: /index.php");
+// echo json_encode(["message" => "Logout correcto"]);

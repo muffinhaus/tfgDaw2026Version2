@@ -1,0 +1,87 @@
+a {
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ----------------- Base Mobile First ----------------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #220101;
+  color: #fff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Menú oculto por defecto en mobile */
+.nav-menu {
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  background-color: #333;
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 200px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.nav-menu li {
+  margin: 10px 0;
+}
+
+.nav-menu li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Botón hamburguesa visible */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Cuando el menú está activo */
+.nav-menu.active {
+  display: flex;
+}
+
+/* ----------------- Pantallas grandes ----------------- */
+@media screen and (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-menu {
+    display: flex !important; /* Mostrar siempre */
+    position: static;
+    flex-direction: row;
+    background: none;
+    width: auto;
+    padding: 0;
+  }
+
+  .nav-menu li {
+    margin: 0 15px;
+  }
+}

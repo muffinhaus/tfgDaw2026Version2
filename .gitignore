@@ -1,0 +1,11 @@
+#Ignorar logs
+*.log
+
+#Archivos de configuracion local
+.env
+
+#Dependencias (Node,PHP, etc.)
+node_modules/
+vendor/
+
+
